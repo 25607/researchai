@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.db
+*.sqlite3
+.ipynb_checkpoints/
+.venv/
+.DS_Store
